@@ -1,0 +1,10 @@
+SHOW DATABASES;
+
+
+SELECT 
+    TABLE_NAME,
+    ENGINE,
+    TABLE_ROWS
+FROM information_schema.TABLES
+WHERE TABLE_SCHEMA = 'RetailInventoryDB'
+ORDER BY TABLE_NAME;
